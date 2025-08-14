@@ -1,0 +1,34 @@
+/* Tailwind CSS is loaded via script tag in index.html */
+
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Test CSS classes */
+.test-nav {
+  background-color: #4338ca;
+  border-bottom: 1px solid #3730a3;
+  padding: 0;
+}
+
+.test-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.test-nav-content {
+  display: flex;
+  height: 80px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.test-logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
